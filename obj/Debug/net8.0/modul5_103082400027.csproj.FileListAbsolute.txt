@@ -1,0 +1,15 @@
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\bin\Debug\net8.0\modul5_103082400027.exe
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\bin\Debug\net8.0\modul5_103082400027.deps.json
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\bin\Debug\net8.0\modul5_103082400027.runtimeconfig.json
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\bin\Debug\net8.0\modul5_103082400027.dll
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\bin\Debug\net8.0\modul5_103082400027.pdb
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.AssemblyInfoInputs.cache
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.AssemblyInfo.cs
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.csproj.CoreCompileInputs.cache
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.sourcelink.json
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.dll
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\refint\modul5_103082400027.dll
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.pdb
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\modul5_103082400027.genruntimeconfig.cache
+D:\Coding\Praktikum S4\KPL\modul5_103082400027\modul5_103082400027\obj\Debug\net8.0\ref\modul5_103082400027.dll
